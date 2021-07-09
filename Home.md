@@ -1,4 +1,4 @@
-
+![cheburaska](https://github.com/dedmedved/cheburaska/blob/master/cheb.png?raw=true)
 
 ### SSDT Static code analysis rules.
 
