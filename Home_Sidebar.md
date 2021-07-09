@@ -1,1 +1,1 @@
-Sidebar
+![cheburaska](https://github.com/dedmedved/cheburashka/blob/master/cheb.png?raw=true)
