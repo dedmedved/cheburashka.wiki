@@ -1,4 +1,4 @@
-![Cheburashka Explained](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F1%2F1c%2FCheburashka_A.V._Alfeevskiy_%2528illustration%2529_1965.jpg%2F220px-Cheburashka_A.V._Alfeevskiy_%2528illustration%2529_1965.jpg&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCheburashka&tbnid=M9d8vDDZKYxXPM&vet=12ahUKEwivqY-V9dXxAhUPgRoKHWAdCn0QMygregUIARCVAw..i&docid=EjyEu-PzOORMkM&w=220&h=162&q=cheburashka&ved=2ahUKEwivqY-V9dXxAhUPgRoKHWAdCn0QMygregUIARCVAw)# Welcome to the cheburashka wiki!
+
 
 ### SSDT Static code analysis rules.
 
