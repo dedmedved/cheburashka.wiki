@@ -4,7 +4,7 @@
 ### SSDT Static code analysis rules.
 
 * [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
-* DM0002 - AvoidUnusedVariables                         		
+* [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002) - AvoidUnusedVariables                         		
 * DM0003 - AvoidWriteOnlyVariables                      		
 * DM0004 - AvoidUnusedTableVariable                     		
 * DM0005 - AvoidUnusedParameter                         		
