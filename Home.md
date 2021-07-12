@@ -5,14 +5,14 @@
 
 * [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002) - AvoidUnusedVariables                         		
-* DM0003 - AvoidWriteOnlyVariables                      		
-* DM0004 - AvoidUnusedTableVariable                     		
-* DM0005 - AvoidUnusedParameter                         		
+* [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
+* [DM0004](https://github.com/dedmedved/cheburashka/wiki/DM0004)- AvoidUnusedTableVariable                     		
+* [DM0005](https://github.com/dedmedved/cheburashka/wiki/DM0005)- AvoidUnusedParameter                         		
 
 ***
 
-* DM0011 - EnforcePrimaryKey                            		
-* DM0012 - EnforceClusteredIndex                        		
+* [DM0011](https://github.com/dedmedved/cheburashka/wiki/DM0011)- EnforcePrimaryKey                            		
+* [DM0012](https://github.com/dedmedved/cheburashka/wiki/DM0012)- EnforceClusteredIndex                        		
 * DM0013 - EnforceClusteredIndexIsPrimaryOrForeignKey    		
 * DM0014 - EnforceForeignKeyIsIndexed                    		
 * DM0016 - EnforceIndexKeyColumnSeparation               		
