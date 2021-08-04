@@ -30,10 +30,9 @@ The project is compiled agains the latest verson of DacFx - currently 15.xxx so 
 
 
 
-### SSDT Static code analysis rules.
+### Just take me to the SSDT Static code analysis rules.
 
-* [DM0001](https://github.com/dedmed
-ved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
+* [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002) - AvoidUnusedVariables                         		
 * [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
 * [DM0004](https://github.com/dedmedved/cheburashka/wiki/DM0004)- AvoidUnusedTableVariable                     		
