@@ -1,3 +1,4 @@
+### Overview
 
 ## What is it ?
 Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsofts data project technologies.
@@ -30,7 +31,7 @@ The project is compiled agains the latest verson of DacFx - currently 15.xxx so 
 
 
 
-### Just take me to the SSDT Static code analysis rules.
+# Just take me to the SSDT Static code analysis rules.
 
 * [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002) - AvoidUnusedVariables                         		
