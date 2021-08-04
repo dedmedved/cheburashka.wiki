@@ -1,21 +1,33 @@
 
-### What is it ?
+## What is it ?
 Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsofts data project technologies.
 
-### What's it's based on ?
-Code I wrote 10 years, ported to SSDT by way of the official MS Sample project, and with tips and techniques lifted from Ed Elliott's Agile SQl pages.
+## What's it's based on ?
+Code I wrote 10 years, ported to SSDT by way of the official MS Sample project, and with tips and techniques lifted from Ed Elliott's Agile SQl pages.  There's a 3rd party open-source graph module I use for working out dependencies.
 
-### Who owns the copyright ?
-Anything orginal to me, is mine, anything from the MS sample project is MS's, copyright notices not-withstanding.
+## Who owns the copyright ?
+Anything orginal to me, is mine, anything from the MS sample project is MS's, any other accidental copyright notices not-withstanding.  Any other code included belongs to the respective authors.
 
-### Who can use this code ?
+## Who can use this code ?
 Any-one.
 
-### What are your qualifications for writing this code ?
+## What are your qualifications for writing this code ?
 None.  None at all.
 
-### Should I use Cheburashka rather than SQL Prompt ?
+## Should I use Cheburashka rather than SQL Prompt ?
 Probably not, but at least it's free.
+
+## Why isn't there an install package ?
+a) I haven't got round to it.
+b) You probably feel safer compiling from source rather than installing some dodgy package off the internet
+c) If you are interested in this project, you're proabaly already the kind of person who wants to tinker with the code.
+
+##  How do I install it?
+There will be instructions later, for now hunt down the MS sample code and use that.
+
+## Which version of DacFx etc do I need?
+The project is compiled agains the latest verson of DacFx - currently 15.xxx so SQL Server 2019 and Azure compatible.  If you're stuck with an earlier version you'll have to make the appropriate adjustments.
+
 
 
 ### SSDT Static code analysis rules.
