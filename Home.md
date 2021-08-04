@@ -29,7 +29,8 @@ There will be instructions later, for now hunt down the MS sample code and use t
 ## Which version of DacFx etc do I need?
 The project is compiled agains the latest verson of DacFx - currently 15.xxx so SQL Server 2019 and Azure compatible.  If you're stuck with an earlier version you'll have to make the appropriate adjustments.
 
-
+## So what exactly are these rules then ?
+I'd not describe them as recommendations, let alone guards against outright error.  Some are things commonly assumed to be the proper way to write T-SQL code (at some point in time.)  At best most are stylistic preferences.  You might even find rules which contradict each other.  At least you get a choice in those circumstances.  I hope you find at least one of them to be useful.
 
 # Just take me to the SSDT Static code analysis rules.
 
