@@ -30,7 +30,7 @@ There will be instructions later, for now hunt down the MS sample code and use t
 The project is compiled agains the latest verson of DacFx - currently 15.xxx so SQL Server 2019 and Azure compatible.  If you're stuck with an earlier version you'll have to make the appropriate adjustments.
 
 ## So what exactly are these rules then ?
-I'd not describe them as recommendations, let alone guards against outright error.  Some are things commonly assumed to be the proper way to write T-SQL code (at some point in time.)  At best most are stylistic preferences.  You might even find rules which contradict each other.  At least you get a choice in those circumstances.  I hope you find at least one of them to be useful.
+Not recommendations for sure, let alone checks for outright errors.  Some are things commonly assumed to be, or to have been, the proper way to write T-SQL code.  At best most are stylistic preferences, which is why some rules contradict others.  At least you get a choice.  I hope you find at least one of them to be useful.
 
 # Just take me to the SSDT Static code analysis rules.
 
@@ -44,14 +44,14 @@ I'd not describe them as recommendations, let alone guards against outright erro
 
 * [DM0011](https://github.com/dedmedved/cheburashka/wiki/DM0011)- EnforcePrimaryKey                            		
 * [DM0012](https://github.com/dedmedved/cheburashka/wiki/DM0012)- EnforceClusteredIndex                        		
-* DM0013 - EnforceClusteredIndexIsPrimaryOrForeignKey    		
-* DM0014 - EnforceForeignKeyIsIndexed                    		
-* DM0016 - EnforceIndexKeyColumnSeparation               		
-* DM0017 - CheckUniqueIndexHasNoNullColumns              		
-* DM0018 - CheckUniqueConstraintHasNoNullColumns         		
-* DM0019 - CheckUniqueKeysAreNotDuplicated               		
-* DM0020 - CheckClusteredKeyColumnsNotIncludedInIndex    		
-* DM0022 - EnforceNamedConstraint                        		
+* [DM0013](https://github.com/dedmedved/cheburashka/wiki/DM0013)- EnforceClusteredIndexIsPrimaryOrForeignKey    		
+* [DM0014](https://github.com/dedmedved/cheburashka/wiki/DM0014)- EnforceForeignKeyIsIndexed                    		
+* [DM0016](https://github.com/dedmedved/cheburashka/wiki/DM0016)- EnforceIndexKeyColumnSeparation               		
+* [DM0017](https://github.com/dedmedved/cheburashka/wiki/DM0017)- CheckUniqueIndexHasNoNullColumns              		
+* [DM0018](https://github.com/dedmedved/cheburashka/wiki/DM0018)- CheckUniqueConstraintHasNoNullColumns         		
+* [DM0019](https://github.com/dedmedved/cheburashka/wiki/DM0019)- CheckUniqueKeysAreNotDuplicated               		
+* [DM0020](https://github.com/dedmedved/cheburashka/wiki/DM0020)- CheckClusteredKeyColumnsNotIncludedInIndex    		
+* [DM0022](https://github.com/dedmedved/cheburashka/wiki/DM0022)- EnforceNamedConstraint                        		
 
 ***
 
