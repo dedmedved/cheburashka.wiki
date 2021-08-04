@@ -3,7 +3,7 @@
 ## What is it ?
 Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsofts data project technologies.
 
-## What's it's based on ?
+## What's it based on ?
 Code I wrote 10 years, ported to SSDT by way of the official MS Sample project, and with tips and techniques lifted from Ed Elliott's Agile SQl pages.  There's a 3rd party open-source graph module I use for working out dependencies.
 
 ## Who owns the copyright ?
