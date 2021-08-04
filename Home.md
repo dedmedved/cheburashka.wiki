@@ -34,10 +34,10 @@ Not recommendations for sure, let alone checks for outright errors.  Some are th
 
 ## Acknowledgenents
 As they sort of say in YouTube  land - this project was in part made possible by those nice people at JetBrains, and also those other nice people at PVS-Studio.
-I.E. a free open-source license for Resharper and also one for PVS-Studio.  The latter is the reason for the copyright notices everywhehre whihc all have to say the same thing.
+I.E. a free open-source license for Resharper and also one for PVS-Studio.  The latter is the reason for the copyright notices everywhere which all have to say the same thing.
 
 ## Why 10 years ?
-Has it really been that long?  Doesn't time fly when you're having fun ?  Life is what happens when you're making other plans. In my other life I was a success, a real success mind you.  If not now then when ?
+Has it really been that long?  Doesn't time fly when you're having fun ?  Life is what happens when you're making other plans. In my other life I was a success, a real success mind you.  If not now then when ?  Writing tests takes a very long time, a very very very long time.  I'm still stuck in a job where I write a lot of TSQL code.  Some times I'm just not in the mood.
 
 
 
