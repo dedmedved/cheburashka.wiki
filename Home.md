@@ -19,9 +19,9 @@ None.  None at all.
 Probably not, but at least it's free.
 
 ## Why isn't there an install package ?
-a) I haven't got round to it.
-b) You probably feel safer compiling from source rather than installing some dodgy package off the internet
-c) If you are interested in this project, you're proabaly already the kind of person who wants to tinker with the code.
+1. I haven't got round to it.
+1. You probably feel safer compiling from source rather than installing some dodgy package off the internet
+1. If you are interested in this project, you're probably already the kind of person who wants to tinker with the code.
 
 ##  How do I install it?
 There will be instructions later, for now hunt down the MS sample code and use that.
@@ -34,8 +34,8 @@ Not recommendations for sure, let alone checks for outright errors.  Some are th
 
 # Just take me to the SSDT Static code analysis rules.
 
-* [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
-* [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002) - AvoidUnusedVariables                         		
+* [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001)- AvoidUninitialisedVariables      
+* [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002)- AvoidUnusedVariables                         		
 * [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
 * [DM0004](https://github.com/dedmedved/cheburashka/wiki/DM0004)- AvoidUnusedTableVariable                     		
 * [DM0005](https://github.com/dedmedved/cheburashka/wiki/DM0005)- AvoidUnusedParameter                         		
