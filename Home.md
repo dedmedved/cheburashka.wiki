@@ -24,13 +24,22 @@ Probably not, but at least it's free.
 1. If you are interested in this project, you're probably already the kind of person who wants to tinker with the code.
 
 ##  How do I install it?
-There will be instructions later, for now hunt down the MS sample code and use that.
+There will be instructions later, for now, hunt down the MS sample code and use that.
 
 ## Which version of DacFx etc do I need?
 The project is compiled agains the latest verson of DacFx - currently 15.xxx so SQL Server 2019 and Azure compatible.  If you're stuck with an earlier version you'll have to make the appropriate adjustments.
 
 ## So what exactly are these rules then ?
 Not recommendations for sure, let alone checks for outright errors.  Some are things commonly assumed to be, or to have been, the proper way to write T-SQL code.  At best most are stylistic preferences, which is why some rules contradict others.  At least you get a choice.  I hope you find at least one of them to be useful.
+
+## Acknowledgenents
+As they sort of say in YouTube  land - this project was in part made possible by those nice people at JetBrains, and also those other nice people at PVS-Studio.
+I.E. a free open-source license for Resharper and also one for PVS-Studio.  The latter is the reason for the copyright notices everywhehre whihc all have to say the same thing.
+
+## Why 10 years ?
+Has it really been that long?  Doesn't time fly when you're having fun ?  Life is what happens when you're making other plans. In my other life I was a success, a real success mind you.  If not now then when ?
+
+
 
 # Just take me to the SSDT Static code analysis rules.
 
