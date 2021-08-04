@@ -1,9 +1,27 @@
 
+### What is it ?
+Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsofts data project technologies.
+
+### What's it's based on ?
+Code I wrote 10 years, ported to SSDT by way of the official MS Sample project, and with tips and techniques lifted from Ed Elliott's Agile SQl pages.
+
+### Who owns the copyright ?
+Anything orginal to me, is mine, anything from the MS sample project is MS's, copyright notices not-withstanding.
+
+### Who can use this code ?
+Any-one.
+
+### What are your qualifications for writing this code ?
+None.  None at all.
+
+### Should I use Cheburashka rather than SQL Prompt ?
+Probably not, but at least it's free.
 
 
 ### SSDT Static code analysis rules.
 
-* [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
+* [DM0001](https://github.com/dedmed
+ved/cheburashka/wiki/DM0001) - AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002) - AvoidUnusedVariables                         		
 * [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
 * [DM0004](https://github.com/dedmedved/cheburashka/wiki/DM0004)- AvoidUnusedTableVariable                     		
