@@ -1,7 +1,7 @@
+[Just take me to the SSDT Static code analysis rules.](#the-ssdt-static-code-analysis-rules)
+
+
 # Overview
-
-[Just take me to the SSDT Static code analysis rules.](#just-take-me-to-the-ssdt-static-code-analysis-rules)
-
 
 ## What is it ?
 Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsoft's data project technology.
@@ -44,7 +44,7 @@ Has it really been that long?  Doesn't time fly when you're having fun ?  Life i
 
 
 
-# Just take me to the SSDT Static code analysis rules.
+# The SSDT Static code analysis rules.
 
 * [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001)- AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002)- AvoidUnusedVariables                         		
