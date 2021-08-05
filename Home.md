@@ -1,6 +1,6 @@
 # Overview
 
-[Just take me to the SSDT Static code analysis rules.](#Just take me to the SSDT Static code analysis rules.)
+[Just take me to the SSDT Static code analysis rules.](#just-take-me-to-the-ssdt-static-code-analysis-rules)
 
 
 ## What is it ?
