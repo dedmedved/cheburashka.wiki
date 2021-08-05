@@ -1,7 +1,7 @@
 # Overview
 
-[Custom foo description](#foo)
-#Foo
+[Just take me to the SSDT Static code analysis rules.](# Just take me to the SSDT Static code analysis rules.)
+
 
 ## What is it ?
 Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsoft's data project technology.
