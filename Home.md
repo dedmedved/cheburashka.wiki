@@ -12,7 +12,7 @@ Anything orginal to me, is mine, anything from the MS sample project is MS's, an
 ## Who can use this code ?
 Any-one.
 
-## What are your qualifications for writing this code ?
+## What are your qualifications for writing this ?
 None.  None at all.
 
 ## Should I use Cheburashka rather than SQL Prompt ?
@@ -64,45 +64,45 @@ Has it really been that long?  Doesn't time fly when you're having fun ?  Life i
 
 ***
 
-* DM0023 - AvoidBareReturn                              		
-* DM0024 - AvoidDirectUseOfRowcount                     		
-* DM0025 - AvoidGoto                                    		
-* DM0026 - EnforceCaptureSPReturnStatus                 		
-* DM0027 - EnforceReturn                                		
-* DM0028 - EnforceTryCatch                              		
+* [DM0023](https://github.com/dedmedved/cheburashka/wiki/DM0023)- AvoidBareReturn                              		
+* [DM0024](https://github.com/dedmedved/cheburashka/wiki/DM0024)- AvoidDirectUseOfRowcount                     		
+* [DM0025](https://github.com/dedmedved/cheburashka/wiki/DM0025)- AvoidGoto                                    		
+* [DM0026](https://github.com/dedmedved/cheburashka/wiki/DM0026)- EnforceCaptureSPReturnStatus                 		
+* [DM0027](https://github.com/dedmedved/cheburashka/wiki/DM0027)- EnforceReturn                                		
+* [DM0028](https://github.com/dedmedved/cheburashka/wiki/DM0028)- EnforceTryCatch                              		
 
 ***
 
-* DM0029 - AvoidOnePartNames                            		
+* [DM0029](https://github.com/dedmedved/cheburashka/wiki/DM0029)- AvoidOnePartNames                            		
 
 ***
 
-* DM0030 - AvoidNullLiteral                                    
-* DM0031 - DisallowAllCodeManipulationOfProjectDefinedObjects  
-* DM0032 - DisallowUseOfSp_ReName                              
-* DM0033 - EnforceForeignKey                                   
-* DM0034 - EnforceForeignKeyIsUniquelyIndexed                  
-* DM0035 - CheckMultipleForeignKeysBetweenTheSameTable         
-* DM0036 - CheckMultipleForeignKeysFromOneTable                
-* DM0037 - CheckOrphanedBeginEndBlocks                         
-* DM0038 - CheckUnnecessaryBrackets                            
-* DM0039 - EnforceVariableLengthDataSpecification              
-* DM0040 - CheckDefaultsAreOnNotNullColumns                    
-* DM0041 - AvoidErrorNumber                                    
-* DM0042 - AvoidUnusedLabels                                   
-* DM0043 - AvoidNonANSIJoins                                   
+* [DM0030](https://github.com/dedmedved/cheburashka/wiki/DM0030)- AvoidNullLiteral                                    
+* [DM0031](https://github.com/dedmedved/cheburashka/wiki/DM0031)- DisallowAllCodeManipulationOfProjectDefinedObjects  
+* [DM0032](https://github.com/dedmedved/cheburashka/wiki/DM0032)- DisallowUseOfSp_ReName                              
+* [DM0033](https://github.com/dedmedved/cheburashka/wiki/DM0033)- EnforceForeignKey                                   
+* [DM0034](https://github.com/dedmedved/cheburashka/wiki/DM0034)- EnforceForeignKeyIsUniquelyIndexed                  
+* [DM0035](https://github.com/dedmedved/cheburashka/wiki/DM0035)- CheckMultipleForeignKeysBetweenTheSameTable         
+* [DM0036](https://github.com/dedmedved/cheburashka/wiki/DM0036)- CheckMultipleForeignKeysFromOneTable                
+* [DM0037](https://github.com/dedmedved/cheburashka/wiki/DM0037)- CheckOrphanedBeginEndBlocks                         
+* [DM0038](https://github.com/dedmedved/cheburashka/wiki/DM0038)- CheckUnnecessaryBrackets                            
+* [DM0039](https://github.com/dedmedved/cheburashka/wiki/DM0039)- EnforceVariableLengthDataSpecification              
+* [DM0040](https://github.com/dedmedved/cheburashka/wiki/DM0040)- CheckDefaultsAreOnNotNullColumns                    
+* [DM0041](https://github.com/dedmedved/cheburashka/wiki/DM0041)- AvoidErrorNumber                                    
+* [DM0042](https://github.com/dedmedved/cheburashka/wiki/DM0042)- AvoidUnusedLabels                                   
+* [DM0043](https://github.com/dedmedved/cheburashka/wiki/DM0043)- AvoidNonANSIJoins                                   
 
 ***
 
-* DM0045 - CheckOpenTransactionCountCode                       
+* [DM0045](https://github.com/dedmedved/cheburashka/wiki/DM0045)- CheckOpenTransactionCountCode                       
 
 ***
 
-* DM0047 - EnforceTableAlias                                   
-* DM0048 - PreferThrowToRaiserror                              
-* DM0049 - PreferConstantInitialisation                        
-* DM0050 - AvoidRaiseErrorOutsideTryCatch                      
-* DM0051 - EnforceExplicitInsertColumnList                     
+* [DM0047](https://github.com/dedmedved/cheburashka/wiki/DM0047)- EnforceTableAlias                                   
+* [DM0048](https://github.com/dedmedved/cheburashka/wiki/DM0048)- PreferThrowToRaiserror                              
+* [DM0049](https://github.com/dedmedved/cheburashka/wiki/DM0049)- PreferConstantInitialisation                        
+* [DM0050](https://github.com/dedmedved/cheburashka/wiki/DM0050)- AvoidRaiseErrorOutsideTryCatch                      
+* [DM0051](https://github.com/dedmedved/cheburashka/wiki/DM0051)- EnforceExplicitInsertColumnList                     
 
 ***
 
