@@ -4,7 +4,7 @@
 # Overview
 
 ## What is it ?
-Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsoft's data project technology.
+Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsoft's database project technology.
 
 ## What's it based on ?
 It's based on code I wrote 10 years for the GDR version of MS's database project technology, grafted onto the basics of the official MS Sample SSDT project, sprinkled with tips and techniques lifted from Ed Elliott's Agile SQL pages.  There's a 3rd party open-source graph module I use for working out dependencies.
