@@ -4,13 +4,13 @@
 # Overview
 
 ## What is it ?
-Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules I wrote for the previous version of Microsoft's database project technology.
+Cheburashka is a partial re-implemention for SSDT of a set of static analysis rules written for the previous version of Microsoft's database project technology.
 
 ## What's it based on ?
-It's based on code I wrote 10 years for the GDR version of MS's database project technology, grafted onto the rootstock of the official MS Sample SSDT project, and decorated with tips and techniques lifted from Ed Elliott's Agile SQL pages.  There's a 3rd party open-source graph module I use for working out dependencies.
+It's based on code that was written 10 years for the GDR version of MS's database project technology, grafted onto the rootstock of the official MS Sample SSDT project, and decorated with tips and techniques lifted from Ed Elliott's Agile SQL pages.  There's a 3rd party open-source graph module used for working out dependencies.
 
 ## Why the name ?
-Cheburashka is an "animal unknown to science" - it more or less defines this project.  I always though Uspensky's creature a not so subtle dig at the standards of Soviet manufacturing, well, of society as a whole under communism.  This didn't prevent Cheburashka from being the mascot of the Moscow Olympics.
+Cheburashka is an "animal unknown to science" - it more or less defines this project.  Uspensky's creature can be seen as a not so subtle dig at the standards of Soviet manufacturing, and, well, of society as a whole under communism.  Cheburashka was also the mascot of the Moscow Olympics.  So the Soviets chose not to see that message.
 
 ## Who owns the copyright ?
 Anything orginal to me, is mine, anything from the MS sample project is MS's, any other accidental copyright notices not-withstanding.  Any other code included belongs to the respective authors.
