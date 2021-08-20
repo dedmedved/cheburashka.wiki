@@ -109,8 +109,8 @@ Has it really been that long?  Doesn't time fly when you're having fun ?  Life i
 * [DM0049](https://github.com/dedmedved/cheburashka/wiki/DM0049)- PreferConstantInitialisation                        
 * [DM0050](https://github.com/dedmedved/cheburashka/wiki/DM0050)- AvoidRaiseErrorOutsideTryCatch                      
 * [DM0051](https://github.com/dedmedved/cheburashka/wiki/DM0051)- EnforceExplicitInsertColumnList                     
-* [DM0052](https://github.com/dedmedved/cheburashka/wiki/DM0051)- CheckForInsteadOfTriggersOnTables
-* [DM0053](https://github.com/dedmedved/cheburashka/wiki/DM0051)- CheckForMultipleOutputVariables
+* [DM0052](https://github.com/dedmedved/cheburashka/wiki/DM0052)- CheckForInsteadOfTriggersOnTables
+* [DM0053](https://github.com/dedmedved/cheburashka/wiki/DM0053)- CheckForMultipleOutputVariables
 
 
 ***
