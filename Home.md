@@ -1,5 +1,6 @@
 [Just take me to the SSDT Static code analysis rules.](#the-ssdt-static-code-analysis-rules)
 
+[Further Links.](#the-ssdt-static-code-analysis-rules)
 
 # Overview
 
