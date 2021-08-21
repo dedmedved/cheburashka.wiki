@@ -34,7 +34,9 @@ Probably not, but at least it's free.
 1. If you are interested in this project, you're probably already the kind of person who wants to tinker with the code.
 
 ##  How do I install it?
-There will be instructions later, for now, hunt down the MS sample code and use that.
+
+[Follow these instructions](https://github.com/dedmedved/cheburashka/wiki/BuildAndInstallationInstructions)
+
 
 ## Which version of DacFx etc do I need?
 The project is compiled agains the latest verson of DacFx - currently 15.xxx so SQL Server 2019 and Azure compatible.  If you're stuck with an earlier version you'll have to make the appropriate adjustments.
