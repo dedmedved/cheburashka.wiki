@@ -17,6 +17,8 @@ The rules work with both VS2017 and VS2019.
 
 In this example the highlighted files were copied.
 
+![FilesToCopy](https://github.com/dedmedved/cheburashka/blob/master/files.png?raw=true)
+
 Do not copy any of the DACFx or other MS files
 
 
