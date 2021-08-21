@@ -1,6 +1,6 @@
-[Just take me to the SSDT Static code analysis rules](#the-ssdt-static-code-analysis-rules)
+[Just take me to the SSDT Static code analysis rules.](#the-ssdt-static-code-analysis-rules)
 
-[Further Links](https://github.com/dedmedved/cheburashka/wiki/Further Links)
+[Further Links](https://github.com/dedmedved/cheburashka/wiki/FurtherLinks)
 
 
 
