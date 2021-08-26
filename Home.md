@@ -55,6 +55,11 @@ Has it really been that long?  Doesn't time fly when you're having fun ?  Life i
 
 # The SSDT Static code analysis rules.
 
+## Notes
+
+The rules concerning indexing assume traditional index structures.  
+Column-store indexes are not explicitly considered by the code, neither are hash indexes for memory-optimised tables.
+
 * [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001)- AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002)- AvoidUnusedVariables                         		
 * [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
