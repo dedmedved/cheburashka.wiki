@@ -6,5 +6,8 @@
 * [QuickGraph on GitHub](https://github.com/pelikhan/quickgraph)
 * [QuickGraph on CodePlex](https://archive.codeplex.com/?p=quickgraph)
 * [Dave Ballantyne's TSQL Smells](https://github.com/davebally/TSQL-Smells)
+* [SQL Code Smells](https://www.sqlshack.com/sql-code-smells-rules/)
 * [Microsoft DacFx Samples - including sample code analysis rules](https://github.com/Microsoft/DACExtensions)
 * [Ed Elliots GitHub repos](https://github.com/GoEddie)
+* [Resharper](https://www.jetbrains.com/resharper)
+* [PVS-Studio](https://pvs-studio.com/en)
