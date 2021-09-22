@@ -45,8 +45,9 @@ The project is compiled agains the latest verson of DacFx - currently 15.xxx so 
 Not recommendations for sure, let alone checks for outright errors.  Some are things commonly assumed to be, or to have been, the proper way to write T-SQL code.  At best most are stylistic preferences, which is why some rules contradict others.  At least you get a choice.  I hope you find at least one of them to be useful.
 
 ## Acknowledgenents
-As they sort of say in YouTube  land - this project was in part made possible by those nice people at JetBrains, and also those other nice people at PVS-Studio.
-I.E. a free open-source license for Resharper and also one for PVS-Studio.  The latter is the reason for the copyright notices everywhere which all have to say the same thing.
+As they say in YouTube land - this project was in part made possible by those nice people at JetBrains, and also by those other nice people at PVS-Studio. (which is the reason for the copyright notices everywhere which all have to say the same thing.)
+And, of course, to the author of QuickGraph.
+And, not least, but last, to Microsoft for giving us the best Database Development tools I've ever used.
 
 ## Why 10 years ?
 Well, it's a long story.
