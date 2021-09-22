@@ -14,7 +14,7 @@ Cheburashka is a partial re-implemention for SSDT of a set of static analysis ru
 It's based on code that was written 10 years for the GDR version of MS's database project technology, grafted onto the rootstock of the official MS Sample SSDT project, and decorated with tips and techniques lifted from Ed Elliott's Agile SQL pages.  There's a 3rd party open-source graph module used for working out dependencies.
 
 ## Why the name ?
-Cheburashka is an "animal unknown to science" - it more or less defines this project.  Uspensky's creature can be seen as a not so subtle dig at the standards of Soviet manufacturing, and, well, of society as a whole under communism.  Cheburashka was also the mascot of the Moscow Olympics.  So the Soviets chose not to see that message.
+Cheburashka is an "animal unknown to science" - it more or less defines this project.  Uspensky's creature can be seen as a not so subtle dig at the standards of Soviet manufacturing, and, well, of society as a whole under communism.  
 
 ## Who owns the copyright ?
 Anything orginal to me, is mine, anything from the MS sample project is MS's, any other accidental copyright notices not-withstanding.  Any other code included belongs to the respective authors.
@@ -49,7 +49,7 @@ As they sort of say in YouTube  land - this project was in part made possible by
 I.E. a free open-source license for Resharper and also one for PVS-Studio.  The latter is the reason for the copyright notices everywhere which all have to say the same thing.
 
 ## Why 10 years ?
-Has it really been that long?  Doesn't time fly when you're having fun ?  Life is what happens when you're making other plans. In my other life I was a success, a real success mind you.  If not now then when ?  Writing tests takes a very long time, a very very very long time.  I'm still stuck in a job where I write a lot of TSQL code.  Some times I'm just not in the mood.
+Well, it's a long story.
 
 
 
