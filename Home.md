@@ -125,7 +125,7 @@ Column-store indexes are not explicitly considered by the code, neither are hash
 * [DM0051](https://github.com/dedmedved/cheburashka/wiki/DM0051)- EnforceExplicitInsertColumnList                     
 * [DM0052](https://github.com/dedmedved/cheburashka/wiki/DM0052)- CheckForInsteadOfTriggersOnTables
 * [DM0053](https://github.com/dedmedved/cheburashka/wiki/DM0053)- CheckForMultipleOutputVariables
-
+* [DM0054](https://github.com/dedmedved/cheburashka/wiki/DM0054)- CheckCallerDefinesCorrectOutputVariables
 
 ***
 
