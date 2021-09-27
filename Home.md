@@ -69,6 +69,7 @@ Column-store indexes are not explicitly considered by the code, neither are hash
 * [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
 * [DM0004](https://github.com/dedmedved/cheburashka/wiki/DM0004)- AvoidUnusedTableVariable                     		
 * [DM0005](https://github.com/dedmedved/cheburashka/wiki/DM0005)- AvoidUnusedParameter                         		
+* [DM0006](https://github.com/dedmedved/cheburashka/wiki/DM0006)- EnforceSingleReturn
 
 ***
 
