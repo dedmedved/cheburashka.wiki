@@ -11,3 +11,4 @@
 * [Ed Elliots GitHub repos](https://github.com/GoEddie)
 * [Resharper](https://www.jetbrains.com/resharper)
 * [PVS-Studio](https://pvs-studio.com/en)
+* [Tom CartWright's SqlServer.Rules] (https://github.com/tcartwright/SqlServer.Rules)
