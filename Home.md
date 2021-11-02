@@ -81,7 +81,6 @@ Column-store indexes are not explicitly considered by the code, neither are hash
 * [DM0017](https://github.com/dedmedved/cheburashka/wiki/DM0017)- CheckUniqueIndexHasNoNullColumns              		
 * [DM0018](https://github.com/dedmedved/cheburashka/wiki/DM0018)- CheckUniqueConstraintHasNoNullColumns         		
 * [DM0019](https://github.com/dedmedved/cheburashka/wiki/DM0019)- CheckUniqueKeysAreNotDuplicated               		
-* [DM0020](https://github.com/dedmedved/cheburashka/wiki/DM0020)- CheckClusteredKeyColumnsNotIncludedInIndex    		
 * [DM0022](https://github.com/dedmedved/cheburashka/wiki/DM0022)- EnforceNamedConstraint                        		
 
 ***
