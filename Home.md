@@ -116,7 +116,7 @@ Column-store indexes are not explicitly considered by the code, neither are hash
 ***
 
 * [DM0045](https://github.com/dedmedved/cheburashka/wiki/DM0045)- CheckOpenTransactionCountCode                       
-* [DM0046](https://github.com/dedmedved/cheburashka/wiki/DM0047)- EnforceColumnPrefix
+* [DM0046](https://github.com/dedmedved/cheburashka/wiki/DM0046)- EnforceColumnPrefix
 * [DM0047](https://github.com/dedmedved/cheburashka/wiki/DM0047)- EnforceTableAlias                                   
 * [DM0048](https://github.com/dedmedved/cheburashka/wiki/DM0048)- PreferThrowToRaiserror                              
 * [DM0049](https://github.com/dedmedved/cheburashka/wiki/DM0049)- PreferConstantInitialisation                        
