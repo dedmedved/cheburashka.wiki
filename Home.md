@@ -127,6 +127,9 @@ Well, it's a long story.
 * [DM0052](https://github.com/dedmedved/cheburashka/wiki/DM0052)- CheckForInsteadOfTriggersOnTables
 * [DM0053](https://github.com/dedmedved/cheburashka/wiki/DM0053)- CheckForMultipleOutputVariables
 * [DM0054](https://github.com/dedmedved/cheburashka/wiki/DM0054)- CheckCallerDefinesCorrectOutputVariables
+* [DM0055](https://github.com/dedmedved/cheburashka/wiki/DM0055)- EnforceSingleColumnPrefix
+* [DM0056](https://github.com/dedmedved/cheburashka/wiki/DM0056)- EnforceUniqueTableAlias
+* [DM0057](https://github.com/dedmedved/cheburashka/wiki/DM0057)- CheckUniqueConstraintImpliedBySubQuery
 
 ***
 
