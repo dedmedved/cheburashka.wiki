@@ -58,8 +58,10 @@ Well, it's a long story.
 
 ## Notes
 
-The rules concerning indexing assume traditional index structures.  
-Column-store indexes are not explicitly considered by the code, neither are hash indexes for memory-optimised tables.
+* The rules concerning indexing assume traditional index structures.  Column-store indexes are not explicitly considered by the code, neither are hash indexes for memory-optimised tables.
+* If no schema is given, then `_**dbo**_` is assumed.  In general it's impossible to derive the 'correct' schema if none is provided.
+* Aggregate functions are assumed to be just the built-in aggregate functions. I don't know of a way to determine which user functions may be aggregates (outside of the context of a `GROUP BY` clause or a windowing function call).
+
 
 ***
 
