@@ -131,6 +131,7 @@ Well, it's a long story.
 * [DM0055](https://github.com/dedmedved/cheburashka/wiki/DM0055)- EnforceSingleColumnPrefix
 * [DM0056](https://github.com/dedmedved/cheburashka/wiki/DM0056)- EnforceUniqueTableAlias
 * [DM0057](https://github.com/dedmedved/cheburashka/wiki/DM0057)- CheckUniqueConstraintImpliedBySubQuery
+* [DM0057](https://github.com/dedmedved/cheburashka/wiki/DM0058)- PreferDropIfExists
 
 ***
 
