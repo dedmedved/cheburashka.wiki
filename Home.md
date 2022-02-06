@@ -84,6 +84,8 @@ Well, it's a long story.
 * [DM0017](https://github.com/dedmedved/cheburashka/wiki/DM0017)- CheckUniqueIndexHasNoNullColumns              		
 * [DM0018](https://github.com/dedmedved/cheburashka/wiki/DM0018)- CheckUniqueConstraintHasNoNullColumns         		
 * [DM0019](https://github.com/dedmedved/cheburashka/wiki/DM0019)- CheckUniqueKeysAreNotDuplicated               		
+* [DM0020](https://github.com/dedmedved/cheburashka/wiki/DM0020)- PreferExplicitNullInColumnDefinition
+* [DM0021](https://github.com/dedmedved/cheburashka/wiki/DM0021)- AvoidExplicitCollateInDefinition
 * [DM0022](https://github.com/dedmedved/cheburashka/wiki/DM0022)- EnforceNamedConstraint                        		
 
 ***
@@ -131,7 +133,10 @@ Well, it's a long story.
 * [DM0055](https://github.com/dedmedved/cheburashka/wiki/DM0055)- EnforceSingleColumnPrefix
 * [DM0056](https://github.com/dedmedved/cheburashka/wiki/DM0056)- EnforceUniqueTableAlias
 * [DM0057](https://github.com/dedmedved/cheburashka/wiki/DM0057)- CheckUniqueConstraintImpliedBySubQuery
-* [DM0057](https://github.com/dedmedved/cheburashka/wiki/DM0058)- PreferDropIfExists
+* [DM0058](https://github.com/dedmedved/cheburashka/wiki/DM0058)- PreferDropIfExists
+* [DM0059](https://github.com/dedmedved/cheburashka/wiki/DM0059)- AvoidSelectInto
+* [DM0060](https://github.com/dedmedved/cheburashka/wiki/DM0060)- EnforceNoCountXactAbort
+* [DM0061](https://github.com/dedmedved/cheburashka/wiki/DM0061)- CheckMissingInsertColumns
 
 ***
 
