@@ -61,7 +61,7 @@ Well, it's a long story.
 * The rules concerning indexing assume traditional index structures.  Column-store indexes are not explicitly considered by the code, neither are hash indexes for memory-optimised tables.
 * If there is no schema name given for an object in the analysed code, then `dbo` is assumed when looking up the object's definition.  
   In general it's impossible to derive the 'correct' schema if none is provided.
-* Aggregate functions are assumed to consist only of the built-in aggregate functions. I don't know of a way to determine which user functions may be aggregates (outside of the clues given by a `GROUP BY` clause or a windowing function call).
+* Aggregate functions are assumed to consist only of the built-in aggregate functions. I don't know of a way to determine which user functions may be aggregates (outside of the clues given by a `GROUP BY` clause or a windowing function call). <CREATE AGGREGATE> isn't the only way to create an Aggregate function.  
 
 
 ***
