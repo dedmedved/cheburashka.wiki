@@ -88,20 +88,13 @@ Well, it's a long story.
 * [DM0021](https://github.com/dedmedved/cheburashka/wiki/DM0021)- AvoidExplicitCollateInDefinition
 * [DM0022](https://github.com/dedmedved/cheburashka/wiki/DM0022)- EnforceNamedConstraint                        		
 
-***
-
 * [DM0023](https://github.com/dedmedved/cheburashka/wiki/DM0023)- AvoidBareReturn                              		
 * [DM0024](https://github.com/dedmedved/cheburashka/wiki/DM0024)- AvoidDirectUseOfRowcount                     		
 * [DM0025](https://github.com/dedmedved/cheburashka/wiki/DM0025)- AvoidGoto                                    		
 * [DM0026](https://github.com/dedmedved/cheburashka/wiki/DM0026)- EnforceCaptureSPReturnStatus                 		
 * [DM0027](https://github.com/dedmedved/cheburashka/wiki/DM0027)- EnforceReturn                                		
 * [DM0028](https://github.com/dedmedved/cheburashka/wiki/DM0028)- EnforceTryCatch                              		
-
-***
-
 * [DM0029](https://github.com/dedmedved/cheburashka/wiki/DM0029)- AvoidOnePartNames                            		
-
-***
 
 * [DM0030](https://github.com/dedmedved/cheburashka/wiki/DM0030)- AvoidNullLiteral                                    
 * [DM0031](https://github.com/dedmedved/cheburashka/wiki/DM0031)- DisallowAllCodeManipulationOfProjectDefinedObjects  
