@@ -131,5 +131,11 @@ Well, it's a long story.
 * [DM0060](https://github.com/dedmedved/cheburashka/wiki/DM0060)- EnforceNoCountXactAbort
 * [DM0061](https://github.com/dedmedved/cheburashka/wiki/DM0061)- CheckMissingInsertColumns
 
+* [DM0062](https://github.com/dedmedved/cheburashka/wiki/DM0062)- AvoidUnusedTempTable
+* [DM0063](https://github.com/dedmedved/cheburashka/wiki/DM0063)- AvoidUsingNonLocalTempTable
+* [DM0064](https://github.com/dedmedved/cheburashka/wiki/DM0064)- AvoidDroppingTempTable
+* [DM0065](https://github.com/dedmedved/cheburashka/wiki/DM0065)- AvoidReadOnlyTempTable
+
+
 ***
 
