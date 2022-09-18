@@ -62,17 +62,13 @@ Well, it's a long story.
 
 
 ***
-
-
 * [DM0001](https://github.com/dedmedved/cheburashka/wiki/DM0001)- AvoidUninitialisedVariables      
 * [DM0002](https://github.com/dedmedved/cheburashka/wiki/DM0002)- AvoidUnusedVariables                         		
 * [DM0003](https://github.com/dedmedved/cheburashka/wiki/DM0003)- AvoidWriteOnlyVariables                      		
 * [DM0004](https://github.com/dedmedved/cheburashka/wiki/DM0004)- AvoidUnusedTableVariable                     		
 * [DM0005](https://github.com/dedmedved/cheburashka/wiki/DM0005)- AvoidUnusedParameter                         		
 * [DM0006](https://github.com/dedmedved/cheburashka/wiki/DM0006)- EnforceSingleReturn
-
 ***
-
 * [DM0011](https://github.com/dedmedved/cheburashka/wiki/DM0011)- EnforcePrimaryKey                            		
 * [DM0012](https://github.com/dedmedved/cheburashka/wiki/DM0012)- EnforceClusteredIndex                        		
 * [DM0013](https://github.com/dedmedved/cheburashka/wiki/DM0013)- EnforceClusteredIndexIsPrimaryOrForeignKey    		
@@ -84,7 +80,6 @@ Well, it's a long story.
 * [DM0020](https://github.com/dedmedved/cheburashka/wiki/DM0020)- PreferExplicitNullInColumnDefinition
 * [DM0021](https://github.com/dedmedved/cheburashka/wiki/DM0021)- AvoidExplicitCollateInDefinition
 * [DM0022](https://github.com/dedmedved/cheburashka/wiki/DM0022)- EnforceNamedConstraint                        		
-
 * [DM0023](https://github.com/dedmedved/cheburashka/wiki/DM0023)- AvoidBareReturn                              		
 * [DM0024](https://github.com/dedmedved/cheburashka/wiki/DM0024)- AvoidDirectUseOfRowcount                     		
 * [DM0025](https://github.com/dedmedved/cheburashka/wiki/DM0025)- AvoidGoto                                    		
@@ -92,7 +87,6 @@ Well, it's a long story.
 * [DM0027](https://github.com/dedmedved/cheburashka/wiki/DM0027)- EnforceReturn                                		
 * [DM0028](https://github.com/dedmedved/cheburashka/wiki/DM0028)- EnforceTryCatch                              		
 * [DM0029](https://github.com/dedmedved/cheburashka/wiki/DM0029)- AvoidOnePartNames                            		
-
 * [DM0030](https://github.com/dedmedved/cheburashka/wiki/DM0030)- AvoidNullLiteral                                    
 * [DM0031](https://github.com/dedmedved/cheburashka/wiki/DM0031)- DisallowAllCodeManipulationOfProjectDefinedObjects  
 * [DM0032](https://github.com/dedmedved/cheburashka/wiki/DM0032)- DisallowUseOfSp_ReName                              
@@ -107,9 +101,7 @@ Well, it's a long story.
 * [DM0041](https://github.com/dedmedved/cheburashka/wiki/DM0041)- AvoidErrorNumber                                    
 * [DM0042](https://github.com/dedmedved/cheburashka/wiki/DM0042)- AvoidUnusedLabels                                   
 * [DM0043](https://github.com/dedmedved/cheburashka/wiki/DM0043)- AvoidNonANSIJoins                                   
-
 ***
-
 * [DM0045](https://github.com/dedmedved/cheburashka/wiki/DM0045)- CheckOpenTransactionCountCode                       
 * [DM0046](https://github.com/dedmedved/cheburashka/wiki/DM0046)- EnforceColumnPrefix
 * [DM0047](https://github.com/dedmedved/cheburashka/wiki/DM0047)- EnforceTableAlias                                   
@@ -127,18 +119,14 @@ Well, it's a long story.
 * [DM0059](https://github.com/dedmedved/cheburashka/wiki/DM0059)- AvoidSelectInto
 * [DM0060](https://github.com/dedmedved/cheburashka/wiki/DM0060)- EnforceNoCountXactAbort
 * [DM0061](https://github.com/dedmedved/cheburashka/wiki/DM0061)- CheckMissingInsertColumns
-
 * [DM0062](https://github.com/dedmedved/cheburashka/wiki/DM0062)- AvoidUnusedTempTable
 * [DM0063](https://github.com/dedmedved/cheburashka/wiki/DM0063)- AvoidUsingNonLocalTempTable
 * [DM0064](https://github.com/dedmedved/cheburashka/wiki/DM0064)- AvoidDroppingTempTable
 * [DM0065](https://github.com/dedmedved/cheburashka/wiki/DM0065)- AvoidReadOnlyTempTable
-
 ***
-
 * [DM0067](https://github.com/dedmedved/cheburashka/wiki/DM0062)- PreferSelfAssignmentOperators
 * [DM0068](https://github.com/dedmedved/cheburashka/wiki/DM0063)- AvoidExplicitCollateOnModelTables
 * [DM0069](https://github.com/dedmedved/cheburashka/wiki/DM0064)- EnforceDatabaseCollationOnTempTables       
 * [DM0070](https://github.com/dedmedved/cheburashka/wiki/DM0065)- AvoidProcessingHints
-
 ***
 
