@@ -124,9 +124,9 @@ Well, it's a long story.
 * [DM0064](https://github.com/dedmedved/cheburashka/wiki/DM0064)- AvoidDroppingTempTable
 * [DM0065](https://github.com/dedmedved/cheburashka/wiki/DM0065)- AvoidReadOnlyTempTable
 ***
-* [DM0067](https://github.com/dedmedved/cheburashka/wiki/DM0062)- PreferSelfAssignmentOperators
-* [DM0068](https://github.com/dedmedved/cheburashka/wiki/DM0063)- AvoidExplicitCollateOnModelTables
-* [DM0069](https://github.com/dedmedved/cheburashka/wiki/DM0064)- EnforceDatabaseCollationOnTempTables       
-* [DM0070](https://github.com/dedmedved/cheburashka/wiki/DM0065)- AvoidProcessingHints
+* [DM0067](https://github.com/dedmedved/cheburashka/wiki/DM0067)- PreferSelfAssignmentOperators
+* [DM0068](https://github.com/dedmedved/cheburashka/wiki/DM0068)- AvoidExplicitCollateOnModelTables
+* [DM0069](https://github.com/dedmedved/cheburashka/wiki/DM0069)- EnforceDatabaseCollationOnTempTables       
+* [DM0070](https://github.com/dedmedved/cheburashka/wiki/DM0070)- AvoidProcessingHints
 ***
 
