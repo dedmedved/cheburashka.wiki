@@ -128,5 +128,6 @@ Well, it's a long story.
 * [DM0068](https://github.com/dedmedved/cheburashka/wiki/DM0068)- AvoidExplicitCollateOnModelTables
 * [DM0069](https://github.com/dedmedved/cheburashka/wiki/DM0069)- EnforceDatabaseCollationOnTempTables       
 * [DM0070](https://github.com/dedmedved/cheburashka/wiki/DM0070)- AvoidProcessingHints
+* [DM0071](https://github.com/dedmedved/cheburashka/wiki/DM0071)- PreferMinMax
 ***
 
