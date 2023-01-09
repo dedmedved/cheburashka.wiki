@@ -123,7 +123,7 @@ Well, it's a long story.
 * [DM0063](https://github.com/dedmedved/cheburashka/wiki/DM0063)- AvoidUsingNonLocalTempTable
 * [DM0064](https://github.com/dedmedved/cheburashka/wiki/DM0064)- AvoidDroppingTempTable
 * [DM0065](https://github.com/dedmedved/cheburashka/wiki/DM0065)- AvoidReadOnlyTempTable
-***
+* [DM0066](https://github.com/dedmedved/cheburashka/wiki/DM0066)- CheckMissingDefaultableInsertColumns
 * [DM0067](https://github.com/dedmedved/cheburashka/wiki/DM0067)- PreferSelfAssignmentOperators
 * [DM0068](https://github.com/dedmedved/cheburashka/wiki/DM0068)- AvoidExplicitCollateOnModelTables
 * [DM0069](https://github.com/dedmedved/cheburashka/wiki/DM0069)- EnforceDatabaseCollationOnTempTables       
