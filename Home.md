@@ -129,9 +129,8 @@ Well, it's a long story.
 * [DM0069](https://github.com/dedmedved/cheburashka/wiki/DM0069)- EnforceDatabaseCollationOnTempTables       
 * [DM0070](https://github.com/dedmedved/cheburashka/wiki/DM0070)- AvoidProcessingHints
 * [DM0071](https://github.com/dedmedved/cheburashka/wiki/DM0071)- PreferMinMax
-* [DM0072](https://github.com/dedmedved/cheburashka/wiki/DM0072)- PreferMinMax
-* [DM0073](https://github.com/dedmedved/cheburashka/wiki/DM0073)- PreferMinMax
-* [DM0074](https://github.com/dedmedved/cheburashka/wiki/DM0074)- PreferMinMax
-* [DM0075](https://github.com/dedmedved/cheburashka/wiki/DM0075)- PreferMinMax
+* [DM0072](https://github.com/dedmedved/cheburashka/wiki/DM0072)- AvoidUnusedCtes
+* [DM0073](https://github.com/dedmedved/cheburashka/wiki/DM0073)- CheckUniqueFilteredIndexImpliedBySubQuery (incomplete)
+* [DM0074](https://github.com/dedmedved/cheburashka/wiki/DM0074)- CheckMissingNullableInsertColumns
+* [DM0075](https://github.com/dedmedved/cheburashka/wiki/DM0075)- PreferMergeUsesExceptForChangeDetection
 ***
-
